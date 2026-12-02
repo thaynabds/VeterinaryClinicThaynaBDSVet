@@ -1,3 +1,5 @@
+> 🔗 **Demonstração ao vivo:** https://thaynabdstec.com/vetclinic-demo/
+
 # ThaynaBDSVet
 
 Cadastro de pet shop em Java. O programa guarda tutor, animal, setor e produto em memoria, com menu no console.
