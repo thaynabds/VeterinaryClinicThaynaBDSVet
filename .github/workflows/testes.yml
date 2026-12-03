@@ -13,3 +13,5 @@ jobs:
           java-version: 17
           cache: maven
       - run: ./mvnw -B test
+      - name: Contador de testes do README em dia
+        run: node --test scripts/contar-testes.test.mjs && node scripts/contar-testes.mjs --verificar

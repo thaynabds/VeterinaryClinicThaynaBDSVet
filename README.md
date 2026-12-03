@@ -2,6 +2,8 @@
 
 # ThaynaBDSVet
 
+<!-- testes -->[![Testes](https://img.shields.io/badge/testes-10%20automatizados-2e7d32)](.github/workflows/testes.yml)<!-- /testes -->
+
 Cadastro de pet shop em Java. O programa guarda tutor, animal, setor e produto em memoria, com menu no console.
 
 A ficha do animal so abre se o documento informado ja pertence a um tutor. O mesmo documento nao pode ser usado duas vezes. Produto so entra em setor que ja existe. Tutor com animal na ficha nao e apagado. Setor com produto tambem nao.
